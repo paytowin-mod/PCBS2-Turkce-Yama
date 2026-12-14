@@ -22,3 +22,6 @@ Sag taraftaki **Releases** bolumunden indirin:
 - Bu projeler (PCBS2 Turkce Yama ve PCBS2 Co-op) resmi olmayan hayran projeleridir; **PC Building Simulator 2** gelistiricileri veya yayincilari ile hicbir baglantisi yoktur. Oyun ve tum oyun varliklari ilgili sahiplerine aittir. Bu depo hicbir oyun kodu veya oyun varligi dagitmamaktadir.
 - Co-op kurulum paketi (`PCBS2-Coop-Kurulum.zip`), **MIT** lisansli [m12labs/PCBS2-Coop](https://github.com/m12labs/PCBS2-Coop) (v0.121) projesinin derlenmis kolay kurulum paketidir. Uzak oyuncu karakteri GDQuest, Luciano Muñoz ve katkida bulunanlar tarafindan gelistirilen Mannequiny uyarlamasidir (**CC BY 4.0**); karakter animasyonlari Quaternius'un Universal Animation Library kutuphanesini kullanmaktadir (**CC0**) (`Mannequiny.NOTICE.md`).
 - Yukleyici olarak **LGPL-2.1** lisansli [BepInEx 6 IL2CPP](https://github.com/BepInEx/BepInEx) kullanilmaktadir.
+
+## Iletisim
+- Her turlu soru, oneri ve telif/kaldirma talebi icin: `info@paytowin.com.tr`
