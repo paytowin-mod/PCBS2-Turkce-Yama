@@ -1,0 +1,6 @@
+bin/
+obj/
+chunks/
+dist-package/
+.vs/
+*.user
