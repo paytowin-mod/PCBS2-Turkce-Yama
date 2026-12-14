@@ -2,7 +2,7 @@
 
 **PC Building Simulator 2** (Epic Games) icin hazirlanmis kapsamli, dogal Turkce yama ve tek tikla kurulum paketleri.
 
-## Ozellikler (Turkce Yama v1.0.0)
+## Ozellikler (Turkce Yama - Epic Games v1.18 uyumlu)
 - **11.029 ceviri:** Menuler, ayarlar, kariyer gorevleri, e-postalar, egitimler, magaza, BIOS ve oyun ici uygulamalarin tamami dogal Turkceye cevrildi.
 - **Orijinal Donanim Isimleri:** Ekran karti, islemci, anakart, RAM gibi parca adlari ile `3DMark`, `Cinebench`, `OCCT`, `HWInfo` gibi program/marka adlari orijinal haliyle korunmustur.
 - **Font Uyumlu (ASCII-Guvenli):** Turkce ozel karakterler yerine `g, u, s, i, o, c` kullanilarak tum oyun ici fontlarda kutucuk/bozuk karakter sorunu olmadan calisir.
